@@ -1,0 +1,4 @@
+Model,Accuracy (%)
+KNN,83.54430379746836
+Decision Tree,91.13924050632912
+Random Forest,89.87341772151899
